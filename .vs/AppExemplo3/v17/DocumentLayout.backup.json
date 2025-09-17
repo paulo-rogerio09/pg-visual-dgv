@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\formularios\\formexemplogrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\formularios\\formexemplogrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\formularios\\formexemplogrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\formularios\\formexemplogrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|c:\\users\\2025102060042\\downloads\\appexemplo3\\appexemplo3\\appexemplo3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\formularios\\formregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\formularios\\formregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\formularios\\formregistronotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\formularios\\formregistronotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\appexemplo3\\formularios\\formcadastrarveiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08EC50F7-41DC-4A63-BCD4-793DC9D99CFF}|AppExemplo3\\AppExemplo3.csproj|solutionrelative:appexemplo3\\formularios\\formcadastrarveiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Form1.Designer.cs",
+              "RelativeToolTip": "AppExemplo3\\Form1.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T20:17:55.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormRegistroNotas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormRegistroNotas.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Formularios\\FormRegistroNotas.cs",
+              "ToolTip": "C:\\Users\\reina\\OneDrive\\\u00C1rea de Trabalho\\Documentos\\Projetos Aula 2025\\LPV1\\AppExemplo3\\AppExemplo3\\Formularios\\FormRegistroNotas.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\reina\\OneDrive\\\u00C1rea de Trabalho\\Documentos\\Projetos Aula 2025\\LPV1\\AppExemplo3\\AppExemplo3\\Formularios\\FormRegistroNotas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:43:49.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormExemploGrid.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormExemploGrid.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Formularios\\FormExemploGrid.cs",
+              "ToolTip": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormExemploGrid.cs [Design]*",
+              "RelativeToolTip": "AppExemplo3\\Formularios\\FormExemploGrid.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:24:49.488Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormRegistro.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormRegistro.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Formularios\\FormRegistro.cs",
+              "ToolTip": "C:\\Users\\reina\\OneDrive\\\u00C1rea de Trabalho\\Documentos\\Projetos Aula 2025\\LPV1\\AppExemplo3\\AppExemplo3\\Formularios\\FormRegistro.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\reina\\OneDrive\\\u00C1rea de Trabalho\\Documentos\\Projetos Aula 2025\\LPV1\\AppExemplo3\\AppExemplo3\\Formularios\\FormRegistro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:41:13.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Form1.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Form1.cs",
+              "ToolTip": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Form1.cs [Design]",
+              "RelativeToolTip": "AppExemplo3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:24:49.492Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormCadastrarVeiculos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormCadastrarVeiculos.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Formularios\\FormCadastrarVeiculos.cs",
+              "ToolTip": "C:\\Users\\reina\\OneDrive\\\u00C1rea de Trabalho\\Documentos\\Projetos Aula 2025\\LPV1\\AppExemplo3\\AppExemplo3\\Formularios\\FormCadastrarVeiculos.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\reina\\OneDrive\\\u00C1rea de Trabalho\\Documentos\\Projetos Aula 2025\\LPV1\\AppExemplo3\\AppExemplo3\\Formularios\\FormCadastrarVeiculos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:24:49.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Form1.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Form1.cs",
+              "ToolTip": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Form1.cs",
+              "RelativeToolTip": "AppExemplo3\\Form1.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAswCMAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:24:49.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormExemploGrid.cs",
+              "DocumentMoniker": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormExemploGrid.cs",
+              "RelativeDocumentMoniker": "AppExemplo3\\Formularios\\FormExemploGrid.cs",
+              "ToolTip": "C:\\Users\\2025102060042\\Downloads\\AppExemplo3\\AppExemplo3\\AppExemplo3\\Formularios\\FormExemploGrid.cs*",
+              "RelativeToolTip": "AppExemplo3\\Formularios\\FormExemploGrid.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:24:49.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
